@@ -1,5 +1,7 @@
 ## Paper Readings
 ### RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
-- [ ] Understanding LSTM Networks
+- [ ] Understanding LSTM Networks by colah
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
+- [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
+ by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
