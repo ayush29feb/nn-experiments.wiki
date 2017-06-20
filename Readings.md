@@ -5,3 +5,4 @@
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
 - [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
+- [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
