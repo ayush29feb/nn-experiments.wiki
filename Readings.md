@@ -1,9 +1,10 @@
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
-- [ ] Understanding LSTM Networks by colah
+- [x] Understanding LSTM Networks by colah
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
 - [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
+- [ ] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
 
 ## NLP
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
