@@ -1,9 +1,11 @@
-## Paper Readings
-### RNNs
+## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
 - [ ] Understanding LSTM Networks by colah
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
 - [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
+
+## NLP
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
-- [ ] SQuAD: 100,000+ Questions for Machine Comprehension of Text ([paper](https://arxiv.org/pdf/1606.05250.pdf))
+- [ ] SQuAD: 100,000+ Questions for Machine Comprehension of Text ([paper](https://arxiv.org/abs/1606.05250))
+- [ ] Reading Wikipedia to Answer Open-Domain Questions ([paper](https://arxiv.org/abs/1704.00051))
