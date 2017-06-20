@@ -9,3 +9,6 @@
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
 - [ ] SQuAD: 100,000+ Questions for Machine Comprehension of Text ([paper](https://arxiv.org/abs/1606.05250))
 - [ ] Reading Wikipedia to Answer Open-Domain Questions ([paper](https://arxiv.org/abs/1704.00051))
+
+## Uncategorized
+- [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
