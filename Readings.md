@@ -1,3 +1,9 @@
+## CNNs
+- [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/pdf/1311.2901.pdf))
+
+## GANs
+- [ ] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
+
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
 - [x] Understanding LSTM Networks by colah
