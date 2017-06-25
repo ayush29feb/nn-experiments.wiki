@@ -11,6 +11,7 @@
 - [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
 - [ ] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
+- [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/pdf/1704.03477.pdf))
 
 ## NLP
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
