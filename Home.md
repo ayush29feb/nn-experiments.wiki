@@ -1,1 +1,1 @@
-Welcome to the nn-experiments wiki!
+Welcome to nn-experiments wiki! This is my personal log directory for all the resources I used to learning neural networks!
