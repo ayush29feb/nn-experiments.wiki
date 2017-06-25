@@ -3,7 +3,7 @@ Every possible small idea that I have for an neural network experiment is docume
 
 ## RNNs
 - [ ] Tweet generator given a handle
-- [ ] Reserve vega-lite
+- [ ] vega-lite specification generator
 - [ ] Handwriting Generation
 
 ## Uncategorized / Multi-Domain
