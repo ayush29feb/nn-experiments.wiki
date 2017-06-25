@@ -14,6 +14,7 @@
 - [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/pdf/1704.03477.pdf))
 - [ ] Generating Sequences With Recurrent Neural Networks ([paper](https://arxiv.org/abs/1308.0850))
 - [ ] Four Experiments in Handwriting with a Neural Network ([blog](http://distill.pub/2016/handwriting/))
+- [ ] Handwriting Generation Demo in TensorFlow ([blog](http://blog.otoro.net/2015/12/12/handwriting-generation-demo-in-tensorflow/))
 
 ## NLP
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
