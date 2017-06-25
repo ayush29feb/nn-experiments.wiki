@@ -20,6 +20,6 @@
 
 ## Reinforcement Learning
 - [x] Deep Reinforcement Learning: Pong from Pixels ([blog](http://karpathy.github.io/2016/05/31/rl/))
-
+- [ ] Playing Atari with Deep Reinforcement Learning ([paper] (https://arxiv.org/abs/1312.5602)) 
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
