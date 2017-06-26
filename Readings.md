@@ -28,4 +28,4 @@
 
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
-- [ ] Mixture Density Networks with Tensorflow ([blog](http://blog.otoro.net/2015/11/24/mixture-density-networks-with-tensorflow/)) 
+- [x] Mixture Density Networks with Tensorflow ([blog](http://blog.otoro.net/2015/11/24/mixture-density-networks-with-tensorflow/), [my code](https://github.com/ayush29feb/nn-experiments/tree/master/mdn)) 
