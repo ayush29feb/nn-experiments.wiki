@@ -5,7 +5,7 @@
 
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
-- [ ] Learning Typographic Style ([paper] (https://arxiv.org/abs/1603.04000))
+- [ ] Learning Typographic Style ([paper](https://arxiv.org/abs/1603.04000))
 
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
