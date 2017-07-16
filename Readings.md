@@ -1,9 +1,11 @@
 ## CNNs
-- [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/pdf/1311.2901.pdf))
+- [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/abs/1311.2901))
 - [ ] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network ([paper](https://arxiv.org/abs/1609.05158))
 - [ ] Adaptive Deconvolutional Networks for Mid and High Level Feature Learning ([paper](http://www.matthewzeiler.com/pubs/iccv2011/iccv2011.pdf))
+
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
+- [ ] Learning Typographic Style ([paper] (https://arxiv.org/abs/1603.04000))
 
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
@@ -12,7 +14,7 @@
 - [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
 - [ ] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
-- [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/pdf/1704.03477.pdf))
+- [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/abs/1704.03477))
 - [ ] Generating Sequences With Recurrent Neural Networks ([paper](https://arxiv.org/abs/1308.0850))
 - [ ] Four Experiments in Handwriting with a Neural Network ([blog](http://distill.pub/2016/handwriting/))
 - [ ] Handwriting Generation Demo in TensorFlow ([blog](http://blog.otoro.net/2015/12/12/handwriting-generation-demo-in-tensorflow/))
