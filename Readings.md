@@ -1,7 +1,7 @@
 ## CNNs
 - [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/pdf/1311.2901.pdf))
 - [ ] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network ([paper](https://arxiv.org/abs/1609.05158))
-
+- [ ] Adaptive Deconvolutional Networks for Mid and High Level Feature Learning ([paper](http://www.matthewzeiler.com/pubs/iccv2011/iccv2011.pdf))
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
 
