@@ -5,13 +5,13 @@
 
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
-- [ ] Learning Typographic Style ([paper](https://arxiv.org/abs/1603.04000))
+- [x] Learning Typographic Style ([paper](https://arxiv.org/abs/1603.04000))
 
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
 - [x] Understanding LSTM Networks by colah
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
-- [ ] The Unreasonable Effectiveness of Recurrent Neural Networks
+- [x] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
 - [ ] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
 - [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/abs/1704.03477))
