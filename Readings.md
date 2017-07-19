@@ -1,3 +1,5 @@
+## Conceptual
+- [ ] A visual proof that neural nets can compute any function ([paper](http://neuralnetworksanddeeplearning.com/chap4.html))
 ## CNNs
 - [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/abs/1311.2901))
 - [ ] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network ([paper](https://arxiv.org/abs/1609.05158))
