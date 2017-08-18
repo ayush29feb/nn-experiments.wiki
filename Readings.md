@@ -26,10 +26,16 @@
 - [ ] SQuAD: 100,000+ Questions for Machine Comprehension of Text ([paper](https://arxiv.org/abs/1606.05250))
 - [ ] Reading Wikipedia to Answer Open-Domain Questions ([paper](https://arxiv.org/abs/1704.00051))
 - [ ] Character-Level Question Answering with Attention ([paper](https://arxiv.org/abs/1604.00727))
+
 ## Reinforcement Learning
 - [x] Deep Reinforcement Learning: Pong from Pixels ([blog](http://karpathy.github.io/2016/05/31/rl/))
 - [ ] Playing Atari with Deep Reinforcement Learning ([paper](https://arxiv.org/abs/1312.5602))
 - [ ] Trust Region Policy Optimization ([paper](https://arxiv.org/abs/1502.05477))
+
+## Ranking
+- [ ] Practical Lessons from Predicting Clicks on Ads at Facebook ([paper](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf))
+- [ ] Deep Neural Networks for YouTube Recommendations ([paper](https://research.google.com/pubs/pub45530.html))
+- [ ] Deep Interest Network for Click-Through Rate Prediction ([paper](https://arxiv.org/abs/1706.06978v2))
 
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
