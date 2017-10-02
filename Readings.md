@@ -40,7 +40,8 @@
 - [ ] Practical Lessons from Predicting Clicks on Ads at Facebook ([paper](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf))
 - [ ] Deep Neural Networks for YouTube Recommendations ([paper](https://research.google.com/pubs/pub45530.html))
 - [ ] Deep Interest Network for Click-Through Rate Prediction ([paper](https://arxiv.org/abs/1706.06978v2))
-### Decision Trees
+
+## Decision Trees
 - [ ] Stochastic Gradient Boosting (aka GBDT) ([paper](http://statweb.stanford.edu/~jhf/ftp/stobst.pdf))
 
 ## Uncategorized
