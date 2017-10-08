@@ -1,3 +1,4 @@
 - [x] Stanford Machine Learning ([Coursera](https://www.coursera.org/learn/machine-learning))
 - [x] CS231n: Convolutional Neural Networks for Visual Recognition  ([website](http://cs231n.stanford.edu/), [YouTube](https://www.youtube.com/playlist?list=PLlJy-eBtNFt6EuMxFYRiNRS07MCWN5UIA))
+- [ ] CS224n: Natural Language Processing with Deep Learning ([website](http://web.stanford.edu/class/cs224n/), [YouTube](https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6))
 - [ ] CS294-112 Deep Reinforcement Learning ([website](http://rll.berkeley.edu/deeprlcourse/), [YouTube](https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX))
