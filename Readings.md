@@ -27,7 +27,6 @@
 
 ## NLP
 - [x] Word2Vec Tutorial - The Skip-Gram Model ([blog](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/))
-
 - [ ] SQuAD: 100,000+ Questions for Machine Comprehension of Text ([paper](https://arxiv.org/abs/1606.05250))
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
 - [ ] Machine Comprehension Using Match-LSTM and Answer Pointer ([paper](https://arxiv.org/abs/1608.07905))
