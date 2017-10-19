@@ -9,6 +9,8 @@
 - [ ] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network ([paper](https://arxiv.org/abs/1609.05158))
 - [ ] Adaptive Deconvolutional Networks for Mid and High Level Feature Learning ([paper](http://www.matthewzeiler.com/pubs/iccv2011/iccv2011.pdf))
 - [ ] Portrait mode on the Pixel 2 and Pixel 2 XL smartphones([paper](https://research.googleblog.com/2017/10/portrait-mode-on-pixel-2-and-pixel-2-xl.html))
+- [ ] Densely Connected Convolutional Networks([paper](https://arxiv.org/abs/1608.06993))
+- [ ] MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications ([paper](https://arxiv.org/abs/1704.04861))
 
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
