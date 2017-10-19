@@ -43,14 +43,14 @@
 - [ ] Trust Region Policy Optimization ([paper](https://arxiv.org/abs/1502.05477))
 
 ## Ranking
-- [ ] Practical Lessons from Predicting Clicks on Ads at Facebook ([paper](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf))
+- [x] Practical Lessons from Predicting Clicks on Ads at Facebook ([paper](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf))
 - [ ] Deep Neural Networks for YouTube Recommendations ([paper](https://research.google.com/pubs/pub45530.html))
 - [ ] Deep Interest Network for Click-Through Rate Prediction ([paper](https://arxiv.org/abs/1706.06978v2))
 - [ ] Collaborative Topic Modeling for Recommending Scientific Articles([paper](http://www.cs.columbia.edu/~blei/papers/WangBlei2011.pdf))
 - [x] Matrix Factorization: A Simple Tutorial and Implementation in Python ([blog](http://www.quuxlabs.com/blog/2010/09/matrix-factorization-a-simple-tutorial-and-implementation-in-python/))
 - [ ] Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer ([paper](https://arxiv.org/abs/1701.06538))
 ## Decision Trees
-- [ ] Stochastic Gradient Boosting (aka GBDT) ([paper](http://statweb.stanford.edu/~jhf/ftp/stobst.pdf))
+- [x] Stochastic Gradient Boosting (aka GBDT) ([paper](http://statweb.stanford.edu/~jhf/ftp/stobst.pdf))
 
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
