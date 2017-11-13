@@ -1,5 +1,6 @@
 ## Conceptual
 - [ ] A visual proof that neural nets can compute any function ([paper](http://neuralnetworksanddeeplearning.com/chap4.html))
+- [ ] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531))
 
 ## Visualization
 - [ ] SmoothGrad: removing noise by adding noise ([paper](https://arxiv.org/abs/1706.03825), [code](https://github.com/PAIR-code/saliency))
