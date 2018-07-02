@@ -26,7 +26,7 @@
  ([blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/))
 - [x] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
-- [ ] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
+- [x] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
 - [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/abs/1704.03477))
 - [ ] Generating Sequences With Recurrent Neural Networks ([paper](https://arxiv.org/abs/1308.0850))
 - [ ] Four Experiments in Handwriting with a Neural Network ([blog](http://distill.pub/2016/handwriting/))
@@ -38,8 +38,8 @@
 - [ ] ReasoNet: Learning to Stop Reading in Machine Comprehension ([paper](https://arxiv.org/abs/1609.05284))
 - [x] Machine Comprehension Using Match-LSTM and Answer Pointer ([paper](https://arxiv.org/abs/1608.07905))
 - [ ] Learning Natural Language Inference with LSTM ([paper](https://arxiv.org/abs/1512.08849))
-- [ ] Reading Wikipedia to Answer Open-Domain Questions ([paper](https://arxiv.org/abs/1704.00051))
-- [ ] Character-Level Question Answering with Attention ([paper](https://arxiv.org/abs/1604.00727))
+- [x] Reading Wikipedia to Answer Open-Domain Questions ([paper](https://arxiv.org/abs/1704.00051))
+- [x] Character-Level Question Answering with Attention ([paper](https://arxiv.org/abs/1604.00727))
 
 ## Reinforcement Learning
 - [x] Deep Reinforcement Learning: Pong from Pixels ([blog](http://karpathy.github.io/2016/05/31/rl/))
