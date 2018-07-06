@@ -9,7 +9,6 @@
 - [ ] Adaptive Deconvolutional Networks for Mid and High Level Feature Learning ([paper](http://www.matthewzeiler.com/pubs/iccv2011/iccv2011.pdf))
 - [ ] Portrait mode on the Pixel 2 and Pixel 2 XL smartphones([paper](https://research.googleblog.com/2017/10/portrait-mode-on-pixel-2-and-pixel-2-xl.html))
 - [ ] Densely Connected Convolutional Networks([paper](https://arxiv.org/abs/1608.06993))
-- [ ] MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications ([paper](https://arxiv.org/abs/1704.04861))
 - [x] YOLO ([paper](https://arxiv.org/abs/1506.02640))
 - [ ] YOLO9000 ([paper](https://arxiv.org/abs/1612.08242))
 - [x] LCNN ([paper](https://arxiv.org/abs/1611.06473))
@@ -61,6 +60,8 @@
 - [ ] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531?context=cs))
 - [ ] Knowledge Distillation ([blog](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322))
 - [ ] SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size ([paper](https://arxiv.org/abs/1602.07360))
+- [ ] MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications ([paper](https://arxiv.org/abs/1704.04861))
+
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
 - [x] Mixture Density Networks with Tensorflow ([blog](http://blog.otoro.net/2015/11/24/mixture-density-networks-with-tensorflow/), [my code](https://github.com/ayush29feb/nn-experiments/tree/master/mdn)) 
