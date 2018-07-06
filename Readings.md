@@ -56,6 +56,13 @@
 ## Decision Trees
 - [x] Stochastic Gradient Boosting (aka GBDT) ([paper](http://statweb.stanford.edu/~jhf/ftp/stobst.pdf))
 
+## Efficient Deep Learning
+- [ ] LCNN: Lookup-based Convolutional Neural Network ([paper](https://arxiv.org/abs/1611.06473))
+- [x] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks ([paper](https://arxiv.org/abs/1603.05279))
+- [ ] Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding ([paper](https://arxiv.org/abs/1510.00149))
+- [ ] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531?context=cs))
+- [ ] Knowledge Distillation ([blog](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322))
+
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
 - [x] Mixture Density Networks with Tensorflow ([blog](http://blog.otoro.net/2015/11/24/mixture-density-networks-with-tensorflow/), [my code](https://github.com/ayush29feb/nn-experiments/tree/master/mdn)) 
