@@ -62,7 +62,7 @@
 - [ ] Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding ([paper](https://arxiv.org/abs/1510.00149))
 - [ ] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531?context=cs))
 - [ ] Knowledge Distillation ([blog](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322))
-
+- [ ] SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size ([paper](https://arxiv.org/abs/1602.07360))
 ## Uncategorized
 - [ ] One Model To Learn Them All ([paper](https://arxiv.org/abs/1706.05137))
 - [x] Mixture Density Networks with Tensorflow ([blog](http://blog.otoro.net/2015/11/24/mixture-density-networks-with-tensorflow/), [my code](https://github.com/ayush29feb/nn-experiments/tree/master/mdn)) 
