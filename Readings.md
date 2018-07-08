@@ -56,10 +56,10 @@
 ## Efficient Deep Learning
 - [ ] LCNN: Lookup-based Convolutional Neural Network ([paper](https://arxiv.org/abs/1611.06473))
 - [x] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks ([paper](https://arxiv.org/abs/1603.05279))
-- [ ] Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding ([paper](https://arxiv.org/abs/1510.00149))
+- [x] Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding ([paper](https://arxiv.org/abs/1510.00149))
 - [ ] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531?context=cs))
-- [ ] Knowledge Distillation ([blog](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322))
-- [ ] SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size ([paper](https://arxiv.org/abs/1602.07360))
+- [x] Knowledge Distillation ([blog](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322))
+- [x] SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size ([paper](https://arxiv.org/abs/1602.07360))
 - [ ] MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications ([paper](https://arxiv.org/abs/1704.04861))
 
 ## Uncategorized
