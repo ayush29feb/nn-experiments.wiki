@@ -4,7 +4,9 @@ In this wiki, we will discuss various methods that can be used to make machine l
 
 ## Deep Compression: Pruning
 
-## Deep Compression: Weight Sharing, Quantization and Huffman Encoding
+## Deep Compression: Weight Sharing
+
+## Deep Compression: Quantization and Huffman Encoding
 
 ## SquezeNet
 
