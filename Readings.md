@@ -3,6 +3,10 @@
 ## Visualization
 - [ ] SmoothGrad: removing noise by adding noise ([paper](https://arxiv.org/abs/1706.03825), [code](https://github.com/PAIR-code/saliency))
 
+## Computer Vision
+
+- [ ] DensePose: Dense Human Pose Estimation In The Wild ([blog](https://research.fb.com/facebook-open-sources-densepose/), [paper](https://arxiv.org/abs/1802.00434))
+
 ## CNNs
 - [ ] Visualizing and Understanding Convolutional Networks ([paper](https://arxiv.org/abs/1311.2901))
 - [ ] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network ([paper](https://arxiv.org/abs/1609.05158))
