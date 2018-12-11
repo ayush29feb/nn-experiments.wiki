@@ -18,6 +18,7 @@
 - [x] LCNN ([paper](https://arxiv.org/abs/1611.06473))
 
 ## GANs
+- [x] Generative Adversarial Networks ([paper](https://arxiv.org/abs/1406.2661))
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
 - [x] Learning Typographic Style ([paper](https://arxiv.org/abs/1603.04000))
 - [x] Everybody Dance Now ([paper](https://arxiv.org/abs/1808.07371))
