@@ -20,6 +20,9 @@
 ## GANs
 - [x] Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks ([paper](https://arxiv.org/abs/1511.06434))
 - [x] Learning Typographic Style ([paper](https://arxiv.org/abs/1603.04000))
+- [x] Everybody Dance Now ([paper](https://arxiv.org/abs/1808.07371))
+- [x] Pix2PixHD: High-Resolution Image Synthesis and Semantic Manipulation with Conditional GANs
+([paper](https://arxiv.org/pdf/1711.11585.pdf), [code](https://github.com/NVIDIA/pix2pixHD))
 
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
