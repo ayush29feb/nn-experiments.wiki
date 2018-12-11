@@ -31,7 +31,7 @@
 - [x] The Unreasonable Effectiveness of Recurrent Neural Networks
  by karpathy([blog](http://karpathy.github.io/2015/05/21/rnn-effectiveness/))
 - [x] Sequence to Sequence Learning with Neural Networks ([paper](https://research.google.com/pubs/pub43155.html))
-- [ ] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/abs/1704.03477))
+- [x] A Neural Representation of Sketch Drawings ([paper](https://arxiv.org/abs/1704.03477))
 - [ ] Generating Sequences With Recurrent Neural Networks ([paper](https://arxiv.org/abs/1308.0850))
 - [ ] Four Experiments in Handwriting with a Neural Network ([blog](http://distill.pub/2016/handwriting/))
 - [ ] Handwriting Generation Demo in TensorFlow ([blog](http://blog.otoro.net/2015/12/12/handwriting-generation-demo-in-tensorflow/))
@@ -52,8 +52,8 @@
 
 ## Ranking
 - [x] Practical Lessons from Predicting Clicks on Ads at Facebook ([paper](https://research.fb.com/wp-content/uploads/2016/11/practical-lessons-from-predicting-clicks-on-ads-at-facebook.pdf))
-- [ ] Deep Neural Networks for YouTube Recommendations ([paper](https://research.google.com/pubs/pub45530.html))
-- [ ] Deep Interest Network for Click-Through Rate Prediction ([paper](https://arxiv.org/abs/1706.06978v2))
+- [x] Deep Neural Networks for YouTube Recommendations ([paper](https://research.google.com/pubs/pub45530.html))
+- [x] Deep Interest Network for Click-Through Rate Prediction ([paper](https://arxiv.org/abs/1706.06978v2))
 - [ ] Collaborative Topic Modeling for Recommending Scientific Articles([paper](http://www.cs.columbia.edu/~blei/papers/WangBlei2011.pdf))
 - [x] Matrix Factorization: A Simple Tutorial and Implementation in Python ([blog](http://www.quuxlabs.com/blog/2010/09/matrix-factorization-a-simple-tutorial-and-implementation-in-python/))
 - [ ] Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer ([paper](https://arxiv.org/abs/1701.06538))
@@ -61,7 +61,7 @@
 - [x] Stochastic Gradient Boosting (aka GBDT) ([paper](http://statweb.stanford.edu/~jhf/ftp/stobst.pdf))
 
 ## Efficient Deep Learning
-- [ ] LCNN: Lookup-based Convolutional Neural Network ([paper](https://arxiv.org/abs/1611.06473))
+- [x] LCNN: Lookup-based Convolutional Neural Network ([paper](https://arxiv.org/abs/1611.06473))
 - [x] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks ([paper](https://arxiv.org/abs/1603.05279))
 - [x] Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding ([paper](https://arxiv.org/abs/1510.00149))
 - [x] Distilling the Knowledge in a Neural Network ([paper](https://arxiv.org/abs/1503.02531?context=cs))
