@@ -24,6 +24,7 @@
 - [x] Everybody Dance Now ([paper](https://arxiv.org/abs/1808.07371))
 - [x] Pix2PixHD: High-Resolution Image Synthesis and Semantic Manipulation with Conditional GANs
 ([paper](https://arxiv.org/pdf/1711.11585.pdf), [code](https://github.com/NVIDIA/pix2pixHD))
+- [x] Real-valued (Medical) Time Series Generation with Recurrent Conditional GANs ([paper](https://arxiv.org/abs/1706.02633))
 
 ## RNNs
 - [ ] Show, Attend and Tell: Neural Image Caption Generation with Visual Attention ([paper](https://arxiv.org/abs/1502.03044))
